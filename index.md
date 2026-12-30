@@ -2,7 +2,7 @@
 
 Dernière mise à jour : 30 décembre 2026
 
-Mon Journal de Prière est une application Android éditée par Jedidja Wendezande Kabore,
+Mon Journal de Prière est une application Android éditée par Jedidja Kabore,
 à Ouagadougou, Burkina Faso.
 
 ## En résumé
